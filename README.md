@@ -4,9 +4,9 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/mostafagaberahmed"><img src="https://img.shields.io/badge/LinkedIn-mostafagaberahmed-0A66C2?style=for-the-badge&labelColor=0F1728" alt="LinkedIn"/></a>
-<a href="https://mostafagaberahmed.site"><img src="https://img.shields.io/badge/Portfolio-mostafagaberahmed.site-00BD7D?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=0F1728" alt="Portfolio"/></a>
-<a href="mailto:mostafagaber1234560@gmail.com"><img src="https://img.shields.io/badge/Email-Send%20a%20message-EA4335?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=0F1728" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/mostafagaberahmed"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0F1728" alt="LinkedIn"/></a>
+<a href="https://mostafagaberahmed.site"><img src="https://img.shields.io/badge/Portfolio-Visit-00BD7D?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=0F1728" alt="Portfolio"/></a>
+<a href="mailto:mostafagaber1234560@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=0F1728" alt="Email"/></a>
 
 </div>
 
