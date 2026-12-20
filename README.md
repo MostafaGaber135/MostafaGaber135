@@ -45,15 +45,12 @@ Full-Stack Developer building production web apps with **React, Next.js, Node.js
 <p align="center">
 <a href="https://github.com/MostafaGaber135/Sakan"><img src="./assets/project-sakan.svg" width="49%" alt="Sakan — building and compound management platform"/></a>
 <a href="https://github.com/MostafaGaber135/CodeMap"><img src="./assets/project-codemap.svg" width="49%" alt="CodeMap — developer learning roadmap platform"/></a>
-<a href="https://github.com/MostafaGaber135/roadx"><img src="./assets/project-roadx.svg" width="49%" alt="RoadX — graduation project, grade A+"/></a>
-<a href="https://github.com/MostafaGaber135/Hamsa"><img src="./assets/project-hamsa.svg" width="49%" alt="Hamsa — real-time chat app"/></a>
 </p>
 
 <p align="center">
 <b>Live demos:</b>
 <a href="https://sakan-chi.vercel.app">Sakan</a> ·
-<a href="https://code-map-psi.vercel.app/">CodeMap</a> ·
-<a href="https://hamsa-seven.vercel.app">Hamsa</a>
+<a href="https://code-map-psi.vercel.app/">CodeMap</a>
 &nbsp;&nbsp;|&nbsp;&nbsp;
 <b>More:</b>
 <a href="https://github.com/MostafaGaber135/ats-checker-cv">ATS CV Checker</a> (AI resume analyzer, Claude API)
