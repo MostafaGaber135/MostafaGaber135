@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="Mostafa Gaber Ahmed — Full-Stack Developer at PentaValue. React, Next.js, Node.js, TypeScript. Based in Egypt."><title>Mostafa Gaber Ahmed — Full-Stack Developer at PentaValue. React, Next.js, Node.js, TypeScript. Based in Egypt.</title><style>
+.s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif}
+.m{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.a{animation:up .7s cubic-bezier(.2,.7,.2,1) both}
+.f{animation:fade .35s ease both}
+.cur{animation:blink 1.05s steps(1) infinite}
+.pl{animation:pulse 2.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.a,.f,.cur,.pl{animation:none}}
+</style>
+<defs>
+<linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C1526"/><stop offset="1" stop-color="#080D18"/></linearGradient>
+<radialGradient id="hg1" cx="0.12" cy="0.0" r="0.75"><stop offset="0" stop-color="#00BD7D" stop-opacity=".22"/><stop offset="1" stop-color="#00BD7D" stop-opacity="0"/></radialGradient>
+<radialGradient id="hg2" cx="0.92" cy="1.0" r="0.6"><stop offset="0" stop-color="#3B82F6" stop-opacity=".12"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+<pattern id="hgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern>
+<clipPath id="hclip"><rect x="0.5" y="0.5" width="839" height="299" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#hclip)">
+<rect width="840" height="300" fill="url(#hbg)"/>
+<rect width="840" height="300" fill="url(#hgrid)"/>
+<rect width="840" height="300" fill="url(#hg1)"/>
+<rect width="840" height="300" fill="url(#hg2)"/>
+</g>
+<rect x="0.5" y="0.5" width="839" height="299" rx="20" fill="none" stroke="#1E2A3B"/>
+<g class="a" style="animation-delay:.05s"><rect x="44" y="40" width="325.8" height="26" rx="13" fill="#00BD7D" fill-opacity=".1" stroke="#00BD7D" stroke-opacity=".45"/><circle class="pl" cx="59" cy="53" r="4" fill="#00BD7D"/><text class="s" x="71" y="57" font-size="11" font-weight="700" letter-spacing="1.4" fill="#3DDC97">FULL-STACK DEVELOPER · PENTAVALUE</text></g>
+<g class="a" style="animation-delay:.15s"><text class="s" x="42" y="124" font-size="46" font-weight="700" fill="#E6EDF3" letter-spacing="-0.5">Mostafa Gaber</text></g>
+<g class="a" style="animation-delay:.25s"><text class="s" x="44" y="160" font-size="18" font-weight="600" fill="#CBD5E1"><tspan>React</tspan><tspan fill="#00BD7D"> · </tspan><tspan>Next.js</tspan><tspan fill="#00BD7D"> · </tspan><tspan>Node.js</tspan><tspan fill="#00BD7D"> · </tspan><tspan>TypeScript</tspan></text></g>
+<g class="a" style="animation-delay:.35s"><text class="s" x="44" y="194" font-size="14.5" fill="#94A3B8"><tspan x="44" dy="0">Building production web apps — from database</tspan><tspan x="44" dy="21">and APIs to UI — working closely with QA and</tspan><tspan x="44" dy="21">product teams.</tspan></text></g>
+<g class="a" style="animation-delay:.45s"><rect x="44.0" y="258.0" width="76.1" height="28" rx="14.0" fill="#121C2E" stroke="#1E2A3B"/><circle cx="59.0" cy="272.0" r="4" fill="#00BD7D"/><text class="s" x="70.0" y="276.5" font-size="12.5" fill="#E6EDF3">Egypt</text><rect x="128.1" y="258.0" width="157.2" height="28" rx="14.0" fill="#121C2E" stroke="#1E2A3B"/><circle cx="143.1" cy="272.0" r="4" fill="#60A5FA"/><text class="s" x="154.1" y="276.5" font-size="12.5" fill="#E6EDF3">Arabic · English B2</text><rect x="293.2" y="258.0" width="113.6" height="28" rx="14.0" fill="#121C2E" stroke="#1E2A3B"/><circle cx="308.2" cy="272.0" r="4" fill="#F59E0B"/><text class="s" x="319.2" y="276.5" font-size="12.5" fill="#E6EDF3">B.Sc. IT · ITI</text></g>
+<g class="a" style="animation-delay:.2s"><rect x="462" y="36" width="340" height="228" rx="12" fill="#060A13" fill-opacity=".92" stroke="#1E2A3B"/><path d="M474 36H790A12 12 0 0 1 802 48V66H462V48A12 12 0 0 1 474 36Z" fill="#0D1525"/><line x1="462" y1="66" x2="802" y2="66" stroke="#1E2A3B"/><circle cx="480" cy="51" r="5" fill="#FF5F57"/><circle cx="497" cy="51" r="5" fill="#FEBC2E"/><circle cx="514" cy="51" r="5" fill="#28C840"/><text class="m" x="650.0" y="55.5" font-size="11.5" fill="#64748B" text-anchor="middle">mostafa@dev: ~</text></g>
+<g class="f" style="animation-delay:0.70s"><text class="m" x="480" y="94" font-size="13"><tspan fill="#00BD7D">$ </tspan><tspan fill="#E6EDF3">whoami</tspan></text></g>
+<g class="f" style="animation-delay:1.08s"><text class="m" x="480" y="118" font-size="13"><tspan fill="#E6EDF3">mostafa-gaber</tspan></text></g>
+<g class="f" style="animation-delay:1.46s"><text class="m" x="480" y="142" font-size="13"><tspan fill="#00BD7D">$ </tspan><tspan fill="#E6EDF3">cat role.txt</tspan></text></g>
+<g class="f" style="animation-delay:1.84s"><text class="m" x="480" y="166" font-size="13"><tspan fill="#FBBF24">Full-Stack Developer @ PentaValue</tspan></text></g>
+<g class="f" style="animation-delay:2.22s"><text class="m" x="480" y="190" font-size="13"><tspan fill="#00BD7D">$ </tspan><tspan fill="#E6EDF3">ls stack/</tspan></text></g>
+<g class="f" style="animation-delay:2.60s"><text class="m" x="480" y="214" font-size="13"><tspan fill="#93C5FD">react  next.js  node.js  typescript</tspan></text></g>
+<g class="f" style="animation-delay:2.98s"><text class="m" x="480" y="238" font-size="13" fill="#00BD7D">$</text><rect class="cur" x="495.7" y="226" width="8" height="15" rx="1" fill="#00BD7D"/></g>
+</svg>
